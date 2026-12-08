@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Galactic Cupid</title>
+</head>
+<body>
+
+<h1>💘 Galactic Cupid</h1>
+
+<p>Love is in the air. Lasers are too.</p>
+
+<button onclick="alert('Launch Pad 7!')">
+🚀 Start
+</button>
+
+</body>
+</html>
